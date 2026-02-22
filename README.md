@@ -399,7 +399,7 @@ ros2 launch drl_grasping optimize.launch.py seed:=69 robot_model:=panda env:=Gra
 
 ## Citation
 
-Please use the following citation if you use `drl_grasping` in your work.
+this work is based on the work of drl-grasping project
 
 ```bibtex
 @inproceedings{orsula_learning_2022,
