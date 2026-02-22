@@ -9,12 +9,7 @@ This project focuses on applying deep reinforcement learning to acquire a robust
   <em>Evaluation of a trained policy on novel scenes (previously unseen camera poses, objects, terrain textures, ...).</em>
 </p>
 
-<p align="center" float="middle">
-  <a href="https://www.youtube.com/watch?v=btxqzFOgCyQ">
-    <img width="100.0%" src="https://github.com/AndrejOrsula/master_thesis/raw/media/media/webp/sim2real.webp"/>
-  </a>
-  <em>Sim-to-Real transfer of a policy trained solely inside a simulation (zero-shot transfer). Credit: Aalborg University</em>
-</p>
+
 
 
 
